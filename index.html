@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1 style="color: blue; background-color: lightgray; text-align: center;">Welcome to My Portfolio</h1>
+    <h2 style="color: green;">About Me</h2>
+    <p style="font-size: 18px; color: #444;">Hi! I'm Ashi, a <span style="font-weight: bold;">front-end developer</span>
+        intern at Cognifyz Technologies.</p>
+
+
+    <h2>My Picture</h2>
+    <img src="images/myphoto.jpeg" alt="Ashi's Photo" width="300"
+        style="border: 5px solid purple; border-radius: 10px;">
+
+
+    <button onclick="changeBackground()" style="padding: 10px 20px;">Change Background</button>
+
+
+    <h2>API Data from JSONPlaceholder</h2>
+    <div id="api-data"></div>
+
+    <h2>Contact Me</h2>
+    <form onsubmit="return validateForm()" id="contact-form">
+        <label>Name: <input type="text" id="name" /></label><br><br>
+        <label>Email: <input type="email" id="email" /></label><br><br>
+        <input type="submit" value="Submit" />
+        <p id="form-error" style="color: red;"></p>
+    </form>
+
+</body>
+<script src="script.js"></script>
+
+</html>
