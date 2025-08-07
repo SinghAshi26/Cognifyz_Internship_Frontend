@@ -27,7 +27,7 @@ Cognifyz Front-End Development Internship Tasks
 ---
 
 Demo Video Link (LinkedIn):
-👉 [https://www.linkedin.com/posts/ashi-singh-254584371_cognifyztechnologies-frontend-html-activity-7359163458451304450-Xw7i?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFwZcGABfCy16O5W6ireb6P3jd1-_lWNMIg](https://www.linkedin.com/posts/ashi-singh-254584371_cognifyztechnologies-frontend-html-activity-7359163458451304450-Xw7i?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFwZcGABfCy16O5W6ireb6P3jd1-_lWNMIg)
+👉 [https://url-shortener.me/2Y1U]
 
 Thank you to Cognifyz Technologies for the opportunity to learn and grow!
 #cognifyz #cognifyztech #frontenddevelopment #internship
