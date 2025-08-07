@@ -18,12 +18,6 @@ Cognifyz Front-End Development Internship Tasks
 6. Task 6 – Form Styling and Validation:
    A styled contact form with client-side validation using JavaScript.
 
-7. Task 7 – Bootstrap Styling:
-   Bootstrap integrated for responsive grid layout and components.
-
-8. Task 8 – Sass Preprocessing:
-   Sass (styles.scss) compiled to CSS using variables and nesting.
-
 ---
 
 Demo Video Link (LinkedIn):
